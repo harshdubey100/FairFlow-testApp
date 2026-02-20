@@ -1,0 +1,203 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "core_principles": [
+      "Fusion over Imitation: Mix disparate disciplines.",
+      "Emotion First: Every decision maps to a feeling.",
+      "Content is King: Tell a story.",
+      "Zoom In: Bold focus on details.",
+      "Negative Space: Value empty areas.",
+      "Contrast: Light vs Dark, Rough vs Smooth."
+    ],
+    "anti_patterns": [
+      "No purple or teal for CTAs.",
+      "No Inter font for headings.",
+      "No centered layouts by default (asymmetry creates tension).",
+      "No gradient overload (>20%).",
+      "No 'AI slop' emojis (🤖, 🚀, etc)."
+    ]
+  },
+  "theme_strategy": {
+    "archetype": "The Performance Pro (Archetype 2) + Swiss High-Contrast (Archetype 4)",
+    "mood": "Elite, Precision, Kinetic, Data-Driven.",
+    "mode": "Dark Mode Default (Command Center vibe)",
+    "visual_enhancers": {
+      "tracing_beam": "Use for active cards and pricing tables.",
+      "glassmorphism": "Use for sticky headers and floating navs (Optical Clarity style).",
+      "grid_borders": "Use for data-heavy sections (1px border-r border-b).",
+      "ascii_art": "Use for 404s and loaders (retro-tech feel)."
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Plus Jakarta Sans",
+      "weights": ["700", "800"],
+      "usage": "Headings, Hero Text, Big Numbers.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "family": "Public Sans",
+      "weights": ["400", "500"],
+      "usage": "Paragraphs, UI Text, Labels.",
+      "letter_spacing": "tracking-normal"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": ["400"],
+      "usage": "Code snippets, IDs, Financial Data, API Keys."
+    },
+    "rules": [
+      "Headings > 32px must use tracking-tight.",
+      "Overlines must be Uppercase + tracking-[0.2em].",
+      "Line height: leading-none for headers, leading-relaxed for body."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#09090B",
+        "paper": "#18181B",
+        "subtle": "#27272A"
+      },
+      "primary": {
+        "main": "#3B82F6",
+        "hover": "#2563EB",
+        "content": "#FFFFFF"
+      },
+      "secondary": {
+        "main": "#27272A",
+        "content": "#FFFFFF"
+      },
+      "accent": {
+        "success": "#10B981",
+        "warning": "#F97316",
+        "error": "#EF4444",
+        "reward": "#8B5CF6"
+      },
+      "border": {
+        "default": "#27272A",
+        "active": "#3F3F46"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#71717A"
+      }
+    },
+    "gradients": {
+      "reward_card": "linear-gradient(135deg, rgba(59,130,246,0.1) 0%, rgba(16,185,129,0.1) 100%)",
+      "hero_glow": "radial-gradient(circle at center, rgba(59,130,246,0.15) 0%, transparent 70%)"
+    },
+    "contrast_rules": [
+      "Normal Text: 4.5:1 ratio.",
+      "Large Text: 3:1 ratio.",
+      "Interactive: 3:1 against adjacent colors.",
+      "Hover: Explicitly set text color (e.g., hover:text-white)."
+    ]
+  },
+  "layout_strategy": {
+    "spacing": {
+      "philosophy": "Generous Spacing (2-3x normal).",
+      "scale": ["p-4", "p-6", "p-8", "p-12", "p-16", "p-24", "p-32"],
+      "rule": "Containers with borders must have internal padding (p-6 or p-8)."
+    },
+    "grids": {
+      "marketing": "Mode A: The Tetris Grid (Asymmetry, Tension).",
+      "dashboard": "Mode B: High Density Grid (1px gaps, full height children).",
+      "rules": [
+        "Mobile-First: Start with grid-cols-1.",
+        "Grid items must be direct children.",
+        "Use subgrid where necessary."
+      ]
+    },
+    "containers": {
+      "max_width": "max-w-7xl",
+      "alignment": "Left-aligned text for readability, Center for Hero (optional)."
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp or slightly rounded (rounded-md). No pills.",
+      "animation": "Active scale-95, hover brightness-110.",
+      "shadow": "Shadow-none for primary, refined shadow for secondary."
+    },
+    "cards": {
+      "style": "Flat, 1px border (#27272A), no shadow by default.",
+      "hover": "border-primary/50, subtle lift (-translate-y-1).",
+      "types": ["Dashboard Widget", "Reward Card", "Ticket Row"]
+    },
+    "inputs": {
+      "style": "bg-transparent border-input focus:ring-1 focus:ring-primary rounded-md h-10.",
+      "labels": "text-sm font-medium text-muted-foreground mb-2 block."
+    },
+    "navigation": {
+      "sidebar": "Fixed left, border-r border-border, bg-background/95 backdrop-blur.",
+      "header": "Sticky top, glassmorphism (bg-background/70 backdrop-blur-xl border-b)."
+    },
+    "shadcn_customization": [
+      "Override default radius to 0.3rem or 0.",
+      "Remove default shadows from cards.",
+      "Use 'sonner' for toasts.",
+      "Use 'lucide-react' for icons."
+    ]
+  },
+  "motion": {
+    "library": "framer-motion",
+    "defaults": {
+      "duration": 0.3,
+      "ease": [0.25, 0.1, 0.25, 1.0]
+    },
+    "types": [
+      "Staggered entrance for lists.",
+      "Scale tap for buttons.",
+      "Fade in for modals.",
+      "Tracing beam for active borders."
+    ]
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5 or 2, consistent sizing (w-4 h-4, w-5 h-5)."
+    },
+    "images": {
+      "rewards": [
+        {
+          "url": "https://images.unsplash.com/photo-1585183575469-343460119976?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBnYWRnZXQlMjB0ZWNoJTIwcmV3YXJkJTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTU1NDczMXww&ixlib=rb-4.1.0&q=85",
+          "alt": "Premium Smartphone Reward",
+          "category": "Gadgets"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1524289286702-f07229da36f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBnYWRnZXQlMjB0ZWNoJTIwcmV3YXJkJTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTU1NDczMXww&ixlib=rb-4.1.0&q=85",
+          "alt": "Tech Bundle Reward",
+          "category": "Gadgets"
+        },
+        {
+          "url": "https://images.pexels.com/photos/3981749/pexels-photo-3981749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "alt": "Minimalist Tech",
+          "category": "Gadgets"
+        }
+      ],
+      "avatars": [
+        {
+          "url": "https://images.pexels.com/photos/4057039/pexels-photo-4057039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "alt": "User Profile",
+          "category": "User"
+        },
+        {
+          "url": "https://images.pexels.com/photos/30004357/pexels-photo-30004357.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "alt": "Team",
+          "category": "Team"
+        }
+      ]
+    }
+  },
+  "universal_guidelines": [
+    "Don't make generic centered layouts.",
+    "Dark colors look good when used independently without gradients.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Use 'sonner' for toasts.",
+    "All interactive elements MUST include data-testid attribute.",
+    "Prioritize Shadcn components but customize them."
+  ]
+}
